@@ -10,11 +10,7 @@ git clone https://github.com/douglasrohden/PedidoBasico.git
 cd PedidoBasico
 
 # 3. Instale as dependências
-npm install
-# ou
-yarn
+npm install 
 
 # 4. Inicie a aplicação
-npm start
-# ou
-yarn start
+npm dev 
