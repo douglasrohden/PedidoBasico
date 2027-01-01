@@ -7,9 +7,11 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+
 dist
 dist-ssr
 *.local
+
 
 # Editor directories and files
 .vscode/*
@@ -22,3 +24,14 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Installed dependencies and coverage
+node_modules/
+coverage/
+
+# Local environment configuration; keep example templates
+.env
+.env.*
+!.env.example
+!.env.*.example
+.vs/
